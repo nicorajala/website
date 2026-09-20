@@ -37,29 +37,29 @@
 		<div class="boder" id="boder">
 			<div class="start">
 				<p id="intro">Hey! My name is Nico.</p>
-				<p>I am a computer science student at OSAO.</p>
+				<p>I am a computer science student at OAMK.</p>
 				<p class="background">
 					I have been interested about programming and computers from a young age. 
 				</p>
-				<p>My hobbies include playing guitar and playing games.</p>
+				<p>My hobbies include playing guitar and video games.</p>
 			</div>
 
 			<div id="projects-holder">
-				<p class="part-title" id="projects-title">My projects</p>
+				<p class="part-title" id="projects-title">Some of My Projects</p>
 				<div id="projects" class="projects">
 
-					<div id="project" class="project" onclick="openProject('kagetsu')">
+					<div id="project" class="project" onclick="openProject('termemum')">
 						<div class="show">
-							<img id="image" src="res/pictures/ninjagame.webp">
-							<p id="date">2025</p>
-							<p id="game-title">Kagetsu</p>
+							<img id="image" src="res/pictures/termemum2.webp">
+							<p id="date">2026</p>
+							<p id="game-title">Cat project</p>
 						</div>
 						<div class="hide">
-							<p>Stealth game inspired by 14th century Japan.</p>
+							<p>Software that makes music by detecting the colours of my sister's cat under a camera and manipulates sine waves in different ways by where the coloured pixels are on the screen.</p>
 						</div>
 					</div>
-					<div class="project-popup" id="kagetsu">
-						<button class="oth-button" onclick="closeProject('kagetsu')">Back</button>
+					<div class="project-popup" id="termemum">
+						<button class="oth-button" onclick="closeProject('termemum')">Back</button>
 		
 						<div class="project">
 							<div class="slideshow-container">
@@ -67,25 +67,51 @@
 									.slide {background-color: var(--element-bg-color);}
 								</style>
 								<div class="slide fade activus">
-									<img src="res/pictures/ninjagame2.webp">
+									<img src="res/pictures/termemum1.webp">
 								</div>
 							</div>
 							<div class="about-project">
 								<p class="about-project-text">
-									Kagetsu is a stealth game set in somewhat of a fantasy version of 14th century Japan. It is a school project made in Unreal Engine 5.	
+									I wanted the play around with object detection this summer (2026) so I made a quick python script that uses the YOLO object detection from ultralytics from the output of my laptops webcam.
+									I made it track two different colours, blue and black. And depending on their X values on the camera output I made them make sounds using a sinewave 
+									that I then manipulated in ways to make some sort of dungeon synth style music (Look at the repo for the code it's much more complicated and has different parts for the songs etc).
 								</p>
 								<p class="about-project-text" style="margin-top: -3rem;">
-									Some of our inspirations for the game were, Ghost of Tsushima, Hitman series and Sekiro: Shadows Die Twice.
+									Then I got the idea to switch the colours to the colours of my sister's cat, Robin, so he could make music lmao. But it was kind of hard to keep him in front of a laptop webcam, especially since my laptop 
+									had the webcam on the bottom of the screen for some reason. So I setup a script to host a Raspberry Pis camera modules output through localhost and use that instead. I then mounted a cardboard box that had 
+									the Raspberry Pi inside it to my mic stand to record the cat from above and thus my sister's cat made a few songs by staying below the mic stand for a few minutes. This was kind of a complex project but in 
+									reality it wasn't that hard to make. Except the part where I had to try and make the music actually somewhat listenable. The only redeeming part of the actual music is this somewhat complicated lead I made for it
+									but even that sounds kinda shitty.
+								</p>
+								<p class="about-project-text" style="margin-top: -3rem;">
+									Here are some of the best (although still bad) "songs" made by Robin.
+								</p>
+								<p class="about-project-text" style="margin-top: -3rem;">
+									<audio controls>
+										<source src="res/night time.webm" type="audio/webm">
+										Your browser does not support the audio element.
+									</audio>
+									<audio controls>
+										<source src="res/fart_synth_1.webm" type="audio/webm">
+										Your browser does not support the audio element.
+									</audio>
+									<audio controls>
+										<source src="res/Box Theme.webm" type="audio/webm">
+										Your browser does not support the audio element.
+									</audio>
+								</p>
+								<p class="about-project-text" style="margin-top: -3rem;">
+									<a href="https://github.com/nicorajala/project_cat">Cat Project GitHub</a>
 								</p>
 							</div>
 							<br><br>
 						</div>
 					</div>
-
+					
 					<div id="project" class="project" onclick="openProject('termemum')">
 						<div class="show">
 							<img id="image" src="res/pictures/termemum2.webp">
-							<p id="date">2025</p>
+							<p id="date">2025-2026</p>
 							<p id="game-title">Termemum</p>
 						</div>
 						<div class="hide">
@@ -109,10 +135,10 @@
 									Termemum is a terminal emulator written in C for X11. I made it as a challenge for myself.
 									The terminal emulator supports all unix commands since it was built with libVTerm. Termemum support basic customizing of the terminal
 									through a C header file that works as a config (kinda like STs config). There is a downside of using a header file since the whole project
-									needs to be recompiled after changing the config file.
+									needs to be recompiled after changing the config file though.
 								</p>
 								<p class="about-project-text" style="margin-top: -3rem;">
-									It has been tested to work with Wayland on mulitple desktop environments and window managers.
+									It has been tested to work with Wayland (through XWayland) on mulitple desktop environments and window managers.
 									Even though it was built for X11.
 								</p>
 								<p class="about-project-text" style="margin-top: -3rem;">
@@ -124,7 +150,7 @@
 						</div>
 					</div>
 
-					<div id="project" class="project" onclick="openProject('vsaeditor')">
+					<!-- <div id="project" class="project" onclick="openProject('vsaeditor')">
 						<div class="show">
 							<img id="image" src="https://wallpaperaccess.com/full/4148220.jpg">
 							<p id="date">2025</p>
@@ -143,8 +169,8 @@
 									.slide {background-color: var(--element-bg-color);}
 								</style>
 								<div class="slide fade activus">
-									<!-- <div class="numbertext">1 / 3</div>
-									<img src="../../res/pictures/piktir.jpg"> -->
+									<div class="numbertext">1 / 3</div>
+									<img src="../../res/pictures/piktir.jpg">
 									<p>Picture will be added later.</p>
 								</div>
 							</div>
@@ -160,7 +186,7 @@
 							</div>
 							<br><br>
 						</div>
-					</div>
+					</div> -->
 					<div id="project" class="project" onclick="openProject('animal-avalanche')">
 						<div class="show">
 							<img id="image" src="res/pictures/osao_aa_posteri.png">
@@ -190,13 +216,13 @@
 								</p>
 								<p class="about-project-text" style="margin-top: -3rem;">
 									In the game you skii through various mountains as different animals. The game has 6 levels and an open world map.
-									We are planning on releasing the game in 2026.
+									It was displayed at Vectorama 2025 and 2026, where people could come and play a demo version of the game.
 								</p>
 							</div>
 							<br><br>
 						</div>
 					</div>
-					<div id="project" class="project" onclick="openProject('ctc')">
+					<!-- <div id="project" class="project" onclick="openProject('ctc')">
 						<div class="show">
 							<img id="image" src="res/pictures/ctc.png">
 							<p id="date">2024</p>
@@ -237,7 +263,7 @@
 							</div>
 							<br><br>
 						</div>
-					</div>
+					</div> -->
 					<div id="project" class="project" onclick="openProject('nomoottori')">
 						<div class="show">
 							<img id="image" src="res/pictures/Screenshot 2024-12-13 154143.png">
@@ -267,14 +293,14 @@
 									It uses software rendering and raycasting for rendering.
 									(i.e. looks like Duke Nukem 3D).
 								</p>
-								<p class="about-project-text"> 
+								<p class="about-project-text"> <
 									There is no available demo of this project.
 								</p>
 							</div>
 							<br><br>
 						</div>
 					</div>
-					<div id="project" class="project" onclick="openProject('tytt')">
+					<!-- <div id="project" class="project" onclick="openProject('tytt')">
 						<div class="show">
 							<img id="image" src="res/pictures/Kuva1.png">
 							<p id="date">2020-2021</p>
@@ -304,12 +330,12 @@
 									I made it with Unity and it was my first multiplayer
 									game I ever made. It even has user accounts and stats.
 									Kinda cringey game but I learned a lot while making it. <!-- I haven't
-									tested the servers but they could still be working. -->
+									tested the servers but they could still be working.
 								</p>
 							</div>
 							<br><br>
 						</div>
-					</div>
+					</div> -->
 					<div id="project" class="project" onclick="openProject('es-sim')">
 						<div class="show">
 							<img id="image" src="res/pictures/es2.webp">
@@ -342,8 +368,8 @@
 									<video id="video" controls="1" src="../../res/pictures/Early ES Simulator footage.mp4"></video>
 									<p>Early footage of ES Simulator.</p>
 
-									<video id="video" controls="1" src="../../res/pictures/ES simulator - Driver disease.mp4"></video>
-									<p>A youtuber called Pasha Ly made a video of the game.</p>
+									<!-- <video id="video" controls="1" src="../../res/pictures/ES simulator - Driver disease.mp4"></video>
+									<p>A youtuber called Pasha Ly made a video of the game.</p> -->
 								</div>
 							</div>
 							<br><br>
@@ -363,7 +389,7 @@
 							<li>C#</li>
 							<li>Python</li>
 							<li>Java</li>
-							<li>HTML/CSS/JS</li>
+							<li>HTML/CSS/JS/TS</li>
 							<li>Batch and shell scripts</li>
 							<li>And little amounts of many other languages.</li>
 						</ul>
@@ -381,13 +407,13 @@
 							<li>Some Adobe tools (e.g. Photoshop, XD)</li>
 							<li>GIMP</li>
 							<li>Blender</li>
-							<li>Reaper</li>
+							<li>Reaper, Cubase, Logic Pro</li>
 						</ul>
 					</div>
 					<div class="other" id="skill-box">
 						<p class="title">Other skills</p>
 						<ul>
-							<li>Great knowledge about computers and hardware.</li>
+							<li>Knowledge about computers and hardware.</li>
 							<li>Fast learner.</li>
 							<li>Ability to work in a team.</li>
 							<li>Problem solving skills.</li>
@@ -416,7 +442,7 @@
 			</div>
 
 			<div class="footer-text">
-				<p class="cpright">Last updated: 22.3.2026</p>
+				<p class="cpright">Last updated: 20.9.2026</p>
 				<p class="cpright">&#169; 2024-2026 Nico Rajala. All rights reserved</p>
 			</div>
 		</footer>
