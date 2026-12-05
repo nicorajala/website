@@ -360,8 +360,8 @@ body {
     gap: 1.25rem;
     align-items: start;
     justify-items: center;
-    margin: 3rem auto 0;
-    max-width: 1400px;
+    margin: 3rem auto 3rem auto;
+    max-width: 1000px;
     padding: 0 1rem;
 
     transform: .3s;
@@ -648,6 +648,8 @@ body {
 }
 
 .footer {
+    margin-top: 5rem;
+
     background-color: var(--element-bg-color);
 
     box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3);
